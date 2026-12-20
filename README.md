@@ -8,6 +8,10 @@ Proyecto exploratorio para estudiar la relación entre la congestión del tráfi
 - `notebooks/mobility_economy_project_student.ipynb`: notebook con la guía y el análisis en curso.
 - `src/`: scripts de Python de apoyo.
 - `requirements.txt`: dependencias de Python.
+- ## ▶ Cómo abrir el notebook en Google Colab
+Haz clic en el siguiente botón: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lorena-V/Proyecto-Movilidad-urbana/blob/main/notebooks/mobility_economy_project_student.ipynb)
+
+
 
 ## Preparar el entorno
 
